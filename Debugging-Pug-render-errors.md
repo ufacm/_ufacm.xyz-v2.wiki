@@ -7,7 +7,7 @@ When running the server to test your Pug templates, you will likely, at some poi
 However, `good` does _not_ supply you with a trace of what went wrong when rendering your page. As a result, I found this to be the best method of testing page generation:
 
 1. Open a terminal in the directory of the repo.
-2. Start Node. Don't specify a file.
+2. Start Node. Don't specify a file; this start Node in command line mode.
 
     ```
     node
