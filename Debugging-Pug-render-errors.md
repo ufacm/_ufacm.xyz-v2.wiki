@@ -24,5 +24,6 @@ However, `good` does _not_ supply you with a trace of what went wrong when rende
     ```
     Pug.renderFile('file/path/to/template.pug', { data: 'used in template' });
     ```
+    (if you're not sticking any data in the template, you can omit the second argument)
 
 You will be either have HTML returned to you or an error message saying what your mistake was. Happy debugging!
